@@ -1,0 +1,110 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Courier New', monospace;
+    background-color: #000;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.game-container {
+    text-align: center;
+    max-width: 900px;
+    width: 100%;
+}
+
+h1 {
+    font-size: 3rem;
+    letter-spacing: 1rem;
+    margin-bottom: 20px;
+    text-shadow: 0 0 10px #fff, 0 0 20px #fff;
+}
+
+.score-board {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 20px;
+    padding: 20px;
+    background-color: #111;
+    border: 2px solid #333;
+    border-radius: 10px;
+}
+
+.score {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.player-label {
+    font-size: 1rem;
+    color: #888;
+    text-transform: uppercase;
+}
+
+#player1Score,
+#player2Score {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #fff;
+    text-shadow: 0 0 10px #fff;
+}
+
+#pongCanvas {
+    display: block;
+    margin: 0 auto;
+    background-color: #000;
+    border: 3px solid #fff;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+}
+
+.controls {
+    margin-top: 20px;
+    padding: 20px;
+    background-color: #111;
+    border: 2px solid #333;
+    border-radius: 10px;
+    line-height: 1.8;
+}
+
+.controls p {
+    margin: 5px 0;
+    color: #aaa;
+}
+
+.controls strong {
+    color: #fff;
+}
+
+.message {
+    margin-top: 20px;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #fff;
+    text-shadow: 0 0 10px #fff;
+    min-height: 2rem;
+}
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2rem;
+        letter-spacing: 0.5rem;
+    }
+
+    #player1Score,
+    #player2Score {
+        font-size: 2rem;
+    }
+
+    .controls {
+        font-size: 0.9rem;
+    }
+}
